@@ -51,6 +51,8 @@
   .btn.hl{background:var(--black);color:var(--white);box-shadow:0 3px 0 var(--gold)}
   .btn small{display:block;font-weight:500;font-size:13px;opacity:.75;margin-top:2px}
   footer{margin-top:34px;font-size:13px;font-weight:500;opacity:.7}
+  .banner{display:block;text-decoration:none;color:var(--black);background:#fff;border:2px solid var(--gold);border-radius:18px;padding:16px 18px;margin:24px 0 0;font-weight:800;font-size:16.5px;line-height:1.45;box-shadow:0 8px 20px rgba(90,52,24,.12)}
+  .banner .cta{display:block;margin-top:6px;font-weight:800;color:#8a6d1a;font-size:14.5px;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -59,6 +61,10 @@
   <img class="logo" src="logo.png" alt="Shir's Boutique קונדיטוריה בוטיק">
   <p class="tagline">מושב מזור | כשר למהדרין, חלבי</p>
   <div id="links"></div>
+  <a class="banner" href="tel:+972524100148">
+    אנחנו גם עושים מגשי אירוח!
+    <span class="cta">לפרטים לחצו כאן</span>
+  </a>
   <section class="group" id="group">
     <h2>קבוצת העדכונים השקטה שלנו</h2>
     <p>רק אנחנו מפרסמים, בלי הודעות מיותרות.<br>כאן שומעים ראשונים על מבצעים ומועדי הזמנה.</p>
@@ -74,7 +80,6 @@
   var SECTIONS = [
     { title: "חנוכה", links: [
       { text: "הזמנת סופגניות, ספינג' ופריקסה לחנוכה", sub: "מזמינים מראש, איסוף 4.12 עד 11.12", url: "https://shirsbou-prog.github.io/sufganiyot-pricelist/", hl: true, until: "2026-12-10T00:00:00+02:00" },
-      { text: "סדנאות סופגניות לחנוכה", url: "https://shirsbou-prog.github.io/hanukkah/", hl: true, until: "2026-12-01T00:00:00+02:00" },
       { text: "הזמנות גדולות: סופגניות, ספינג' ופריקסה", sub: "למשרדים, אירועים ודוכנים · הצעת מחיר בוואטסאפ", url: WA + encodeURIComponent("היי שיר, אשמח להצעת מחיר להזמנה גדולה לחנוכה (סופגניות / ספינג' / פריקסה) 🎁"), until: "2026-12-10T00:00:00+02:00" }
     ]},
     { title: "כל השנה", links: [
